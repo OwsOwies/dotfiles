@@ -3,8 +3,12 @@
 #   ./scripts/setup.sh pc
 #   ./scripts/setup.sh laptop
 #
-# Points machine.* symlinks to the matching files in machines/ and sets the wallpapers.
-# The symlinks are git-ignored, so the working tree stays clean on both machines.
+# - points machine.* symlinks to the matching files in machines/
+#   (git-ignored, so the working tree stays clean on both machines)
+# - sets the wallpapers
+# - installs fish and tmux plugins (skips what is already installed)
+#
+# Safe to re-run.
 set -e
 
 machine="$1"
