@@ -1,0 +1,50 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+	{
+		"context": "ProjectPanel && not_editing",
+		"bindings": {
+			"escape": "workspace::ToggleLeftDock",
+			"g m": "project_panel::ToggleFocus"
+		}
+	},
+	{
+		"context": "AgentPanel && prompt_editor",
+		"bindings": {
+			"escape": "workspace::ToggleRightDock"
+		}
+	},
+	{
+		"context": "Pane && !Editor",
+		"bindings": {
+			"g m": "project_panel::ToggleFocus"
+		}
+	},
+	{
+		"context": "Editor && vim_mode == normal",
+		"bindings": {
+			"ctrl-h": "pane::ActivatePreviousItem",
+			"ctrl-l": "pane::ActivateNextItem",
+			"ctrl-k": "workspace::ActivatePaneUp",
+			"ctrl-j": "workspace::ActivatePaneDown",
+			"g t": "editor::ToggleFold",
+			"g m": "project_panel::ToggleFocus",
+			"q q": "pane::CloseActiveItem",
+			"g x": "pane::CloseActiveItem",
+			// Workaround for no option to capture jk in hover tooltips
+			"down": "vim::ScrollDown",
+			"up": "vim::ScrollUp"
+		}
+	},
+	{
+		"context": "Editor",
+		"bindings": {
+			"ctrl-s": "workspace::Save"
+		}
+	}
+]

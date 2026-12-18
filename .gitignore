@@ -1,0 +1,15 @@
+**/local.conf
+**/local.ini
+**/local.toml
+**/local.fish
+fish/.config/fish/fish_variables
+tmux/.config/tmux/plugins/
+zed/.config/zed/*
+!zed/.config/zed/settings.json
+!zed/.config/zed/keymap.json
+!zed/.config/zed/tasks.json
+!zed/.config/zed/themes/
+!zed/.config/zed/snippets/
+fish/.config/fish/functions/*nvm*.fish
+fish/.config/fish/completions/nvm.fish
+fish/.config/fish/conf.d/nvm.fish
