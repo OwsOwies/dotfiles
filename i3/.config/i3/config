@@ -202,7 +202,6 @@ bindsym $mod+9 exec "sleep 0.1 && i3lock --blur 5"
 ########################################################################
 
 exec --no-startup-id setxkbmap pl
-exec --no-startup-id ~/.fehbg
 exec --no-startup-id dunst
 exec --no-startup-id picom
 exec --no-startup-id redshift
