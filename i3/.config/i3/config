@@ -71,18 +71,7 @@ set $ws8 "8"
 set $ws9 "9"
 set $ws10 "10"
 
-exec --no-startup-id xrandr --auto --output DP-0 --mode 3840x2160 --rate 60 --scale 1x1 --primary --output HDMI-0 --mode 1920x1200 --rate 60 --scale 1x1 --right-of DP-0 --rotate right; i3-msg "workspace 2; move workspace to output HDMI-0; workspace 1; move workspace to output DP-0"
-
-# Laptop: External monitor over HDMI
-#exec --no-startup-id xrandr --output HDMI-1 --mode 1920x1080 --rate 60 --scale 1x1
-
-# Laptop: Monitor left of the built-in screen
-#exec --no-startup-id xrandr --output DP-1 --left-of eDP-1
-
-workspace $ws1 output DP-0
-workspace $ws2 output HDMI-0
-workspace $ws3 output HDMI-0
-workspace $ws4 output HDMI-0
+include ~/.config/i3/machine.conf
 
 assign [class="Brave-browser"] $ws1
 assign [class="dev.zed.Zed"] $ws2
@@ -144,28 +133,18 @@ bindsym $mod+r mode "resize"
 #
 exec_always --no-startup-id ~/.config/polybar/launch.sh
 
-# Focused border on laptop color (slightly darker) - #3d5231
 # #A3BE8C matches alacritty green
 # #C7B97F is primary text (cheetah yellow)
 
 # class                 border  backgr. text    indicator child_border
-client.focused          #000000 #000000 #ffffff #000000   #A3BE8C
+# client.focused is defined per machine
 client.focused_inactive #000000 #000000 #ffffff #000000   #000000
 client.unfocused        #000000 #000000 #888888 #000000   #051201
 client.urgent           #000000 #000000 #ffffff #000000   #000000
 client.placeholder      #000000 #000000 #ffffff #000000   #000000
 client.background       #ffffff
 
-# Laptop: default_border pixel 2
-default_border pixel 1
-
-# Laptop: gaps inner 0
-gaps inner 4
-
 gaps outer 0
-
-# Laptop: smart_gaps off
-smart_gaps on
 
 ########################################################################
 ########################################################################

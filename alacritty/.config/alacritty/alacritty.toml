@@ -50,10 +50,6 @@ magenta = "0xB48EAD"
 cyan = "0x8FBCBB"
 white = "0xC7B97F"
 
-[font]
-# 16 on desktop (4K), 12 on laptop
-size = 16
-
 [font.normal]
 family = "Hack Nerd Font"
 style = "Regular"
@@ -165,3 +161,4 @@ action = "ResetFontSize"
 [general]
 live_config_reload = true
 working_directory = "None"
+import = ["~/.config/alacritty/machine.toml"]

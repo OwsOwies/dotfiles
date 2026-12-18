@@ -1,7 +1,3 @@
-**/local.conf
-**/local.ini
-**/local.toml
-**/local.fish
 fish/.config/fish/fish_variables
 tmux/.config/tmux/plugins/
 zed/.config/zed/*
@@ -13,3 +9,8 @@ zed/.config/zed/*
 fish/.config/fish/functions/*nvm*.fish
 fish/.config/fish/completions/nvm.fish
 fish/.config/fish/conf.d/nvm.fish
+
+# per-machine symlinks created by scripts/setup.sh
+alacritty/.config/alacritty/machine.toml
+polybar/.config/polybar/machine.ini
+i3/.config/i3/machine.conf
